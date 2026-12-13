@@ -1,0 +1,31 @@
+# MATLAB autosave and backup files
+*.asv
+*.m~
+*.bak
+*.autosave
+
+# Generated files
+*.mex*
+*.p
+*.slxc
+slprj/
+sccprj/
+codegen/
+helpsearch*/
+
+# Packaged apps and toolboxes
+*.mlappinstall
+*.mltbx
+*.ctf
+
+# Orbital data: downloaded locally, never redistributed (Space-Track terms)
+data/
+
+# Credentials
+credentials*
+
+# Operating system and Google Drive files
+desktop.ini
+Thumbs.db
+.DS_Store
+.tmp.drive*/
